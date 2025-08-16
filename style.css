@@ -4,10 +4,10 @@
     --color-dark: black;
     --color-light: white;
     --color-gray: grey;
-    --color-background: white;
+    --color-background: rgb(228, 226, 226);
 
 
-    --font-main: 'robot', arial, sans-serif;
+    --font-main: 'Robot', Arial, sans-serif;
 
     --space-xs: 0.5rem;
     --space-sm: 1rem;
@@ -28,24 +28,25 @@
     padding: 0;
     box-sizing: border-box;
 }
-   
+
 
 body {
     font-family: var(--font-main);
-    line-height: 1.6px;
+    line-height: 1.6;
     color: var(--color-dark);
     background-color: var(--color-background);
 
 }
 
 header {
-    background-color:var (--color-light) ;
+    background-color: var (--color-light);
     padding: var(--space-sm) 0;
-    box-shadow: var(--shadow-lg);
+    box-shadow: var(--shadow-sm);
     position: sticky;
     top: 0;
     z-index: 1000;
 }
+
 nav {
     display: flex;
     justify-content: center;
@@ -55,7 +56,7 @@ nav {
 
 }
 
-nav a:hover{
+nav a:hover {
     background-color: var(--color-primary);
     color: var(--color-light);
     transform: translateY(-2px);
@@ -64,9 +65,8 @@ nav a:hover{
 .hero {
     height: 60vh;
     background-color: var(--color-dark);
-    background-image: url("/https://www.google.com/imgres?q=history%20of%20space%20exploration&imgurl=https%3A%2F%2Fscientiamag.org%2Fwp-content%2Fuploads%2F2023%2F03%2F51669809836_c60485082d_k.jpg&imgrefurl=https%3A%2F%2Fscientiamag.org%2Fhistory-of-space-exploration%2F&docid=ZocnD9WrhrgTmM&tbnid=3xpRGUCR9cg6WM&vet=12ahUKEwjn98vlwI2PAxVu9QIHHXnuJi0QM3oECCwQAA..i&w=1920&h=1080&hcb=2&ved=2ahUKEwjn98vlwI2PAxVu9QIHHXnuJi0QM3oECCwQAA.jpeg");
-
-    display: flex;
+    background-image: url("image.jpeg");
+ display: flex;
     justify-content: center;
     align-items: center;
 }
@@ -74,32 +74,38 @@ nav a:hover{
 .hero-content {
     text-align: center;
     color: var(--color-light);
-    padding: var(--space-sm);
+    padding: var(--space-md);
 
 }
+
 .container {
     padding: var(--space-md);
     margin: 0 auto;
 }
+
 .intro-section {
     text-align: center;
     margin-bottom: var(--space-lg);
 }
+
 .intro-section h2 {
     font-size: 2rem;
     color: var(--color-dark);
-    margin-bottom: var(--shadow-md);
+    margin-bottom: var(--space-md);
 }
+
 .intro-section p {
-    color: var(--color-light);
-    margin:0 auto var(--space-lg);
+    color: var(--color-gray);
+    margin: 0 auto var(--space-sm);
 }
+
 .feature-cards {
     display: flex;
     justify-content: center;
     gap: var(--space-md);
     margin-top: var(--shadow-md);
 }
+
 .cards {
     flex: 1;
     min-width: 250px;
@@ -108,23 +114,27 @@ nav a:hover{
     border-radius: var(--radius-md);
     padding: var(--space-md);
     box-shadow: var(--shadow-sm);
-    transition: all 0.4s ease;
+    transition: all 0.3s ease;
 }
+
 .card:hover {
     transform: translateY(-5px);
     box-shadow: var(--shadow-md);
 }
+
 .cards h3 {
     color: var(--color-primary);
-    margin-bottom: var(--shadow-md);
+    margin-bottom: var(--space-xs);
     font-size: 1.2rem;
 }
+
 .cards p {
     color: var(--color-dark);
-   
+
 }
+
 footer {
-    background-color: var(--color-light);
+    background-color: var(--color-secondary);
     color: var(--color-light);
     text-align: center;
     padding: var(--space-sm) 0;
@@ -133,6 +143,6 @@ footer {
 }
 
 footer p {
-    font-size: o.8rem;
+    font-size: 0.8rem;
     opacity: 0.9;
 }
